@@ -1,0 +1,7 @@
+id,label,from,to,subject,body
+1,ham,alice@example.com,saivinay@gmail.com,Meeting tomorrow,"Hi Saivinay, are we meeting tomorrow at 10?"
+2,spam,offers@cheapmeds.com,saivinay@gmail.com,Cheap meds!,"Buy pills at 90% off. Click here now!"
+3,ham,bob@example.com,saivinay@gmail.com,Re: Project,"I've attached the project files. Please check."
+4,spam,winner@lottery.com,saivinay@gmail.com,You won!,"Congratulations — you won $1,000,000! Claim now."
+5,ham,service@bank.com,alice@example.com,Account update,"Your statement is ready."
+6,spam,promos@shopping.com,alice@example.com,Flash sale!,"Huge discounts for 24 hours only!"

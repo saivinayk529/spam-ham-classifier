@@ -1,0 +1,5 @@
+id,label,from,to,subject,body,text_raw,text,predicted_label
+1,ham,alice@example.com,saivinay@gmail.com,Meeting tomorrow,"Hi Saivinay, are we meeting tomorrow at 10?","Meeting tomorrow Hi Saivinay, are we meeting tomorrow at 10?",meeting tomorrow hi saivinay meeting tomorrow,ham
+2,spam,offers@cheapmeds.com,saivinay@gmail.com,Cheap meds!,Buy pills at 90% off. Click here now!,Cheap meds! Buy pills at 90% off. Click here now!,cheap med buy pill click,ham
+3,ham,bob@example.com,saivinay@gmail.com,Re: Project,I've attached the project files. Please check.,Re: Project I've attached the project files. Please check.,project attached project file please check,ham
+4,spam,winner@lottery.com,saivinay@gmail.com,You won!,"Congratulations — you won $1,000,000! Claim now.","You won! Congratulations — you won $1,000,000! Claim now.",congratulation claim,spam
