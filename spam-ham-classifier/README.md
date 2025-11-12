@@ -59,6 +59,3 @@ Make sure you have Python installed on your machine. You will also need to insta
    python src/classify_by_email.py --email "Your email content here"
    ```
 
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for more details.
